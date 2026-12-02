@@ -34,7 +34,7 @@ This project demonstrates a Security Information and Event Management (SIEM) sol
 
 ## 🔹 Project Report
 
-📄 [View SIEM Project Report (PDF)](Report/SIEM_Project_Report.pdf)
+📄 [View SIEM Project Report (PDF)](https://github.com/emantariq-dev/SIEM-Solution/blob/main/Report/SIEM_Project_Report.pdf)
 
 ## 🔹 Notes
 
