@@ -1,53 +1,41 @@
-#  SIEM Solution – Suricata + Elastic Stack
 
----
+# SIEM Solution – Suricata + Elastic Stack
 
 ## 🔹 Description
 
-This project implements a Security Information and Event Management (SIEM) system using **Suricata** and the **Elastic Stack (Elasticsearch, Kibana, Filebeat)**.
+This project demonstrates a Security Information and Event Management (SIEM) solution using Suricata IDS and the Elastic Stack (Elasticsearch, Logstash, and Kibana). It focuses on network traffic monitoring, intrusion detection, log analysis, and security event visualization through Kibana dashboards.
 
-The system centralizes security logs, monitors network traffic in real-time, generates alerts for suspicious activity, and provides visualization through customizable dashboards.
+## 🔹 Application Screenshots
+
+### 1. Kibana Dashboard
+
+![SIEM Dashboard](screenshots/Dashboard.PNG)
+
+### 2. Suricata Logs
+
+![Suricata Logs](screenshots/suricata%20logs.PNG)
 
 ---
 
 ## 🔹 Features
 
-- **Centralized Security Event Management**  
-  Collect and manage logs from multiple sources in one place.
-
-- **Real-Time Threat Detection & Monitoring**  
-  Detect suspicious activity instantly using Suricata IDS.
-
-- **Customizable Dashboards (Kibana)**  
-  Visualize logs and alerts with interactive dashboards.
-
-- **Compliance Reporting & Auditability**  
-  Maintain logs for auditing and security compliance.
-
-- **Scalable & Cost-Effective**  
-  Built using powerful open-source tools.
-
----
+- **Intrusion Detection:** Suricata IDS monitors network traffic and detects suspicious activities.
+- **Log Collection:** Suricata generates network security logs in JSON format.
+- **Log Processing:** Logstash processes and forwards Suricata logs to Elasticsearch.
+- **Log Analysis:** Elasticsearch stores and indexes security events for efficient searching and analysis.
+- **Data Visualization:** Kibana dashboards provide visual insights into network activity and detected threats.
 
 ## 🔹 Tech Stack
 
-- **IDS:** Suricata  
-- **Log Collection:** Filebeat  
-- **Storage & Analytics:** Elasticsearch  
-- **Visualization:** Kibana  
-- **Operating System:** Ubuntu  
-
----
+- **Suricata:** Network-based Intrusion Detection System (IDS).
+- **Elasticsearch:** Search and analytics engine for storing and indexing logs.
+- **Logstash:** Data processing pipeline for collecting and transforming logs.
+- **Kibana:** Visualization platform for monitoring and analyzing security events.
 
 ## 🔹 Project Report
 
-Detailed setup, configurations, procedures, and screenshots are available in the project report:
-
- **SIEM_Project_Report.pdf**
-
----
+📄 [View SIEM Project Report (PDF)](SIEM_Project_Report.pdf)
 
 ## 🔹 Notes
 
-- This repository contains only **documentation and screenshots**  
-- For complete setup and implementation, refer to the **PDF report**
+This repository contains project documentation, application screenshots, and the project report.
