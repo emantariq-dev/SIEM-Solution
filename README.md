@@ -9,11 +9,11 @@ This project demonstrates a Security Information and Event Management (SIEM) sol
 
 ### 1. Kibana Dashboard
 
-![SIEM Dashboard](screenshots/Dashboard.PNG)
+![SIEM Dashboard](Screenshots/Dashboard.PNG)
 
 ### 2. Suricata Logs
 
-![Suricata Logs](screenshots/suricata%20logs.PNG)
+![Suricata Logs](Screenshots/suricata%20logs.PNG)
 
 ---
 
@@ -34,7 +34,7 @@ This project demonstrates a Security Information and Event Management (SIEM) sol
 
 ## 🔹 Project Report
 
-📄 [View SIEM Project Report (PDF)](SIEM_Project_Report.pdf)
+📄 [View SIEM Project Report (PDF)](Report/SIEM_Project_Report.pdf)
 
 ## 🔹 Notes
 
